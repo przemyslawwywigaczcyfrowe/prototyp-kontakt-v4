@@ -40,76 +40,70 @@
       <h1 style="margin:0;font-size:3.2rem;line-height:1.2;font-weight:700;color:var(--color-title)">Kontakt</h1>
     </section>
 
-    <section data-screen-label="W czym możemy pomóc" style="display:flex;flex-direction:column;gap:15px">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 18px;padding-bottom:12px;border-bottom:2px solid var(--color-title)"><h2 style="margin:0;font-size:2.4rem;line-height:1.2;font-weight:700;color:var(--color-title)">W czym możemy pomóc?</h2></div>
-      <div style="display:grid;grid-template-columns:repeat({{ intentCols }},minmax(0,1fr));gap:2px">
-        <a href="https://www.cyfrowe.pl/sprawdz-status-zamowienia" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};transition:background 200ms ease-in;color:var(--color-text)" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
-          <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-regular fa-truck-fast" style="font-size:1.6rem;color:var(--color-title)"></i></span></div>
-          <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
-          <span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2;overflow-wrap:anywhere">Gdzie jest moja paczka?</span>
-          <span style="font-size:1.3rem;line-height:1.4;color:var(--color-text)">Sprawdź status zamówienia. Wystarczy numer zamówienia i e-mail.</span>
-          </div>
-        </a>
-        <a href="https://www.cyfrowe.pl/serwis" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};transition:background 200ms ease-in;color:var(--color-text)" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
-          <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-regular fa-rotate-left" style="font-size:1.6rem;color:var(--color-title)"></i></span></div>
-          <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
-          <span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2;overflow-wrap:anywhere">Zwrot, reklamacja lub naprawa</span>
-          <span style="font-size:1.3rem;line-height:1.4;color:var(--color-text)">Wypełnij zgłoszenie. Odpiszemy z dalszymi krokami.</span>
-          </div>
-        </a>
-        <a href="tel:+48583264040" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};transition:background 200ms ease-in;color:var(--color-text)" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
-          <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-regular fa-camera" style="font-size:1.6rem;color:var(--color-title)"></i></span></div>
-          <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
-          <span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2;overflow-wrap:anywhere">Pytanie o sprzęt przed zakupem</span>
-          <span style="font-size:1.3rem;line-height:1.4;color:var(--color-text)">Doradca pomoże dobrać sprzęt. Zadzwoń: 58 326 40 40.</span>
-          {{ lineStatus }}
-          </div>
-        </a>
-        <a href="mailto:b2b@cyfrowe.pl" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};transition:background 200ms ease-in;color:var(--color-text)" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
-          <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-regular fa-briefcase" style="font-size:1.6rem;color:var(--color-title)"></i></span></div>
-          <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
-          <span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2;overflow-wrap:anywhere">Zakupy dla firmy</span>
-          <span style="font-size:1.3rem;line-height:1.4;color:var(--color-text)">Faktury, oferty hurtowe, leasing. Napisz na b2b@cyfrowe.pl.</span>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <section data-screen-label="Sposoby kontaktu" style="display:flex;flex-direction:column;gap:15px">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 18px;padding-bottom:12px;border-bottom:2px solid var(--color-title)"><h2 style="margin:0;font-size:2.4rem;line-height:1.2;font-weight:700;color:var(--color-title)">Inna sprawa? Skontaktuj się z nami</h2></div>
-      <div style="display:grid;grid-template-columns:repeat({{ channelCols }},minmax(0,1fr));gap:2px">
+    <section data-screen-label="Sposoby kontaktu" style="display:flex;flex-direction:column;gap:12px">
+      <div style="display:grid;grid-template-columns:repeat({{ topCols }},minmax(0,1fr));gap:2px">
         <a href="tel:+48583264040" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};color:var(--color-text);transition:background 200ms ease-in" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
           <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:9px;flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-regular fa-phone" style="font-size:1.6rem;color:var(--color-title)"></i></span></div>
           <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
-          <span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2">Infolinia</span>
+          <span style="display:flex;align-items:center;gap:9px"><span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2">Infolinia</span></span>
           <span style="font-size:{{ baseFs }};font-weight:400;line-height:1.4;color:var(--color-text);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;width:fit-content" style-hover="color:var(--color-title)">+48 58 326 40 40</span>
           {{ lineStatus }}
-          <span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-clock" style="font-size:1.2rem"></i><span>pon.–pt. 8:00–18:00, sob.–niedz. nieczynne</span></span>
+          <span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-clock" style="font-size:1.2rem"></i><span>pon.–pt. 8:00–18:00</span></span>
           </div>
         </a>
-        <div style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};color:var(--color-text)">
-          <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-regular fa-comment-dots" style="font-size:1.6rem;color:var(--color-title)"></i></span></div>
-          <div style="display:flex;flex-direction:column;gap:6px;min-width:0;width:100%">
-          <span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2">Napisz do nas</span>
-          {{ chatStatus }}
-          <span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-clock" style="font-size:1.2rem"></i><span>pon.–pt. 9:00–17:00</span></span>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:6px;padding-top:3px">
-            <x-import component-from-global-scope="CyfroweDesignSystem_7dee56.Button" as="a" href="#" onClick="{{ openChat }}" variant="border-neutral" dc-props="{{ btnWhite }}" size="small" fluid="{{ true }}" hint-size="100%,36px"><i class="fa-regular fa-comment-dots" style="margin-right:6px"></i>Czat</x-import>
-            <x-import component-from-global-scope="CyfroweDesignSystem_7dee56.Button" as="a" href="https://m.me/CyfrowePL" target="_blank" rel="noopener" variant="border-neutral" dc-props="{{ btnWhite }}" size="small" fluid="{{ true }}" hint-size="100%,36px"><i class="fa-brands fa-facebook-messenger" style="margin-right:6px"></i>Messenger</x-import>
-            <x-import component-from-global-scope="CyfroweDesignSystem_7dee56.Button" as="a" href="#" onClick="{{ openWhatsApp }}" variant="border-neutral" dc-props="{{ btnWhite }}" size="small" fluid="{{ true }}" hint-size="100%,36px"><i class="fa-brands fa-whatsapp" style="margin-right:6px"></i>WhatsApp</x-import>
-          </div>
-          <sc-if value="{{ chatOff }}" hint-placeholder-val="{{ false }}"><span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-envelope" style="font-size:1.2rem"></i><span>Zostaw wiadomość. Odpiszemy w najbliższy dzień roboczy.</span></span></sc-if>
-          </div>
-        </div>
-        <div style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};color:var(--color-text)">
+        <a href="mailto:sklep@cyfrowe.pl" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};color:var(--color-text);transition:background 200ms ease-in" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
           <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-regular fa-envelope" style="font-size:1.6rem;color:var(--color-title)"></i></span></div>
           <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
           <span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2">E-mail</span>
-          <a href="mailto:sklep@cyfrowe.pl" style="font-size:{{ baseFs }};font-weight:400;line-height:1.4;color:var(--color-text);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;width:fit-content" style-hover="color:var(--color-title)">sklep@cyfrowe.pl</a>
+          <span style="font-size:{{ baseFs }};font-weight:400;line-height:1.4;color:var(--color-text);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;width:fit-content" style-hover="color:var(--color-title)">sklep@cyfrowe.pl</span>
           <span style="font-size:1.3rem;line-height:1.4;color:var(--color-text)">Zazwyczaj odpowiadamy w 4h robocze.</span>
-          <a href="https://www.cyfrowe.pl/zadaj-pytanie.html" style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text);text-decoration:underline;text-underline-offset:3px;width:fit-content" style-hover="color:var(--color-title)"><i class="fa-regular fa-file-lines" style="font-size:1.2rem"></i>Wolisz formularz kontaktowy?</a>
           </div>
-        </div>
+        </a>
+        <a href="https://www.cyfrowe.pl/sprawdz-status-zamowienia" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};transition:background 200ms ease-in;color:var(--color-text)" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
+          <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-regular fa-truck-fast" style="font-size:1.6rem;color:var(--color-title)"></i></span></div>
+          <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+          <span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2;overflow-wrap:anywhere">Sprawdź status zamówienia</span>
+          <span style="font-size:1.3rem;line-height:1.4;color:var(--color-text)">Wystarczy numer zamówienia i e-mail.</span>
+          </div>
+        </a>
+        <a href="#" onClick="{{ openChat }}" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};transition:background 200ms ease-in;color:var(--color-text)" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
+          <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-regular fa-comment-dots" style="font-size:1.6rem;color:var(--color-title)"></i></span></div>
+          <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+          <span style="display:flex;align-items:center;gap:9px"><span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2">Czat na żywo</span></span>
+          {{ chatStatus }}
+          <span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-clock" style="font-size:1.2rem"></i><span>pon.–pt. 9:00–17:00</span></span>
+          <sc-if value="{{ chatOff }}" hint-placeholder-val="{{ false }}"><span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-envelope" style="font-size:1.2rem"></i><span>Zostaw wiadomość</span></span></sc-if>
+          </div>
+        </a>
+        <a href="https://m.me/CyfrowePL" target="_blank" rel="noopener" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};transition:background 200ms ease-in;color:var(--color-text)" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
+          <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-brands fa-facebook-messenger" style="font-size:1.8rem;color:var(--color-title)"></i></span></div>
+          <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+          <span style="display:flex;align-items:center;gap:9px"><span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2">Messenger</span></span>
+          {{ chatStatus2 }}
+          <span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-clock" style="font-size:1.2rem"></i><span>pon.–pt. 9:00–17:00</span></span>
+          <sc-if value="{{ chatOff }}" hint-placeholder-val="{{ false }}"><span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-envelope" style="font-size:1.2rem"></i><span>Zostaw wiadomość</span></span></sc-if>
+          </div>
+        </a>
+        <a href="#" onClick="{{ openWhatsApp }}" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};transition:background 200ms ease-in;color:var(--color-text)" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
+          <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-brands fa-whatsapp" style="font-size:1.8rem;color:var(--color-title)"></i></span></div>
+          <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+          <span style="display:flex;align-items:center;gap:9px"><span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2">WhatsApp</span></span>
+          {{ chatStatus3 }}
+          <span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-clock" style="font-size:1.2rem"></i><span>pon.–pt. 9:00–17:00</span></span>
+          <sc-if value="{{ chatOff }}" hint-placeholder-val="{{ false }}"><span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-envelope" style="font-size:1.2rem"></i><span>Zostaw wiadomość</span></span></sc-if>
+          </div>
+        </a>
+        <a href="https://www.cyfrowe.pl/zadaj-pytanie.html" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};transition:background 200ms ease-in;color:var(--color-text)" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
+          <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-regular fa-file-lines" style="font-size:1.6rem;color:var(--color-title)"></i></span></div>
+          <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+          <span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2;overflow-wrap:anywhere">Formularz kontaktowy</span>
+          <span style="font-size:1.3rem;line-height:1.4;color:var(--color-text)">Odpowiemy na podany adres e-mail.</span>
+          </div>
+        </a>
+      </div>
+      <div data-screen-label="Obserwuj nas" style="padding-top:18px;display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap">
+        <span style="font-size:1.5rem;font-weight:400;line-height:1.2;color:var(--color-title)">Obserwuj nas</span>
+        <div style="display:flex;flex-wrap:wrap;gap:9px"><a href="https://www.facebook.com/CyfrowePL" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook" style="width:44px;height:44px;border-radius:50%;background:{{ tileBg }};display:flex;align-items:center;justify-content:center;flex:none;color:var(--color-title);font-size:1.8rem;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:var(--color-title);color:#fff"><i class="fa-brands fa-facebook-f"></i></a><a href="https://www.instagram.com/cyfrowe_pl/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram" style="width:44px;height:44px;border-radius:50%;background:{{ tileBg }};display:flex;align-items:center;justify-content:center;flex:none;color:var(--color-title);font-size:1.8rem;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:var(--color-title);color:#fff"><i class="fa-brands fa-instagram"></i></a><a href="https://www.youtube.com/user/wwwcyfrowepl" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube" style="width:44px;height:44px;border-radius:50%;background:{{ tileBg }};display:flex;align-items:center;justify-content:center;flex:none;color:var(--color-title);font-size:1.8rem;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:var(--color-title);color:#fff"><i class="fa-brands fa-youtube"></i></a><a href="https://www.tiktok.com/@cyfrowe_pl" target="_blank" rel="noopener" title="TikTok" aria-label="TikTok" style="width:44px;height:44px;border-radius:50%;background:{{ tileBg }};display:flex;align-items:center;justify-content:center;flex:none;color:var(--color-title);font-size:1.8rem;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:var(--color-title);color:#fff"><i class="fa-brands fa-tiktok"></i></a><a href="https://twitter.com/Cyfrowe_pl/" target="_blank" rel="noopener" title="X" aria-label="X" style="width:44px;height:44px;border-radius:50%;background:{{ tileBg }};display:flex;align-items:center;justify-content:center;flex:none;color:var(--color-title);font-size:1.8rem;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:var(--color-title);color:#fff"><i class="fa-brands fa-x-twitter"></i></a><a href="#" title="Tookapic" aria-label="Tookapic" style="width:44px;height:44px;border-radius:50%;background:{{ tileBg }};display:flex;align-items:center;justify-content:center;flex:none;color:var(--color-title);font-size:1.8rem;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:var(--color-title);color:#fff"><img src="https://www.cyfrowe.pl/build/app/shop/images/tookapic-logo.3e570de4.svg" alt="" style="height:18px;width:auto;display:block;filter:invert(1);mix-blend-mode:difference"></a></div>
       </div>
     </section>
 
@@ -120,9 +114,7 @@
         <sc-for list="{{ stores }}" as="s" hint-placeholder-count="7">
           <a href="#{{ s.slug }}" onClick="{{ s.onJump }}" style="padding:9px 15px;font-size:{{ baseFs }};line-height:1.2;color:{{ s.chipColor }};background:{{ s.chipBg }};border-radius:50px;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:{{ s.chipHover }};color:{{ s.chipHoverColor }}">{{ s.name }}</a>
         </sc-for>
-        <a href="#" onClick="{{ findNearest }}" style="padding:9px 15px;font-size:{{ baseFs }};line-height:1.2;color:var(--color-title);background:#fff;outline:1px solid var(--color-neutral-200);outline-offset:-1px;border-radius:50px;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:var(--color-neutral-100);color:var(--color-title)"><i class="fa-regular fa-location-crosshairs" style="margin-right:6px"></i>Pokaż najbliższy salon</a>
       </nav>
-      <sc-if value="{{ geoMsgOn }}" hint-placeholder-val="{{ false }}"><span style="font-size:1.3rem;line-height:1.4;color:var(--color-text)">{{ geoMsg }}</span></sc-if>
       <div style="display:grid;grid-template-columns:{{ storeCols }};gap:24px;margin-top:9px">
         <sc-for list="{{ stores }}" as="s" hint-placeholder-count="7">
           <article id="{{ s.slug }}" style="display:flex;flex-direction:column;gap:15px;padding:18px;background:#fff;outline:{{ s.cardRing }};outline-offset:{{ s.cardOff }};scroll-margin-top:24px">
@@ -149,10 +141,6 @@
     </section>
 
     <section data-screen-label="O sklepach" style="margin-top:24px;padding-top:24px;border-top:1px solid var(--color-neutral-100);display:flex;flex-direction:column;gap:15px;font-size:{{ baseFs }};line-height:1.4;color:var(--color-text)">
-      <div data-screen-label="Obserwuj nas" style="display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap">
-        <span style="font-size:1.5rem;font-weight:400;line-height:1.2;color:var(--color-title)">Obserwuj nas</span>
-        <div style="display:flex;flex-wrap:wrap;gap:9px"><a href="https://www.facebook.com/CyfrowePL" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook" style="width:44px;height:44px;border-radius:50%;background:{{ tileBg }};display:flex;align-items:center;justify-content:center;flex:none;color:var(--color-title);font-size:1.8rem;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:var(--color-title);color:#fff"><i class="fa-brands fa-facebook-f"></i></a><a href="https://www.instagram.com/cyfrowe_pl/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram" style="width:44px;height:44px;border-radius:50%;background:{{ tileBg }};display:flex;align-items:center;justify-content:center;flex:none;color:var(--color-title);font-size:1.8rem;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:var(--color-title);color:#fff"><i class="fa-brands fa-instagram"></i></a><a href="https://www.youtube.com/user/wwwcyfrowepl" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube" style="width:44px;height:44px;border-radius:50%;background:{{ tileBg }};display:flex;align-items:center;justify-content:center;flex:none;color:var(--color-title);font-size:1.8rem;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:var(--color-title);color:#fff"><i class="fa-brands fa-youtube"></i></a><a href="https://www.tiktok.com/@cyfrowe_pl" target="_blank" rel="noopener" title="TikTok" aria-label="TikTok" style="width:44px;height:44px;border-radius:50%;background:{{ tileBg }};display:flex;align-items:center;justify-content:center;flex:none;color:var(--color-title);font-size:1.8rem;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:var(--color-title);color:#fff"><i class="fa-brands fa-tiktok"></i></a><a href="https://twitter.com/Cyfrowe_pl/" target="_blank" rel="noopener" title="X" aria-label="X" style="width:44px;height:44px;border-radius:50%;background:{{ tileBg }};display:flex;align-items:center;justify-content:center;flex:none;color:var(--color-title);font-size:1.8rem;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:var(--color-title);color:#fff"><i class="fa-brands fa-x-twitter"></i></a><a href="#" title="Tookapic" aria-label="Tookapic" style="width:44px;height:44px;border-radius:50%;background:{{ tileBg }};display:flex;align-items:center;justify-content:center;flex:none;color:var(--color-title);font-size:1.8rem;transition:background 200ms ease-in,color 200ms ease-in" style-hover="background:var(--color-title);color:#fff"><img src="https://www.cyfrowe.pl/build/app/shop/images/tookapic-logo.3e570de4.svg" alt="" style="height:18px;width:auto;display:block;filter:invert(1);mix-blend-mode:difference"></a></div>
-      </div>
       <p style="margin:0;max-width:900px;text-wrap:pretty">Sklep fotograficzny Cyfrowe.pl posiada swoją główną siedzibę w mieście Gdańsk oraz sklepy stacjonarne w miastach: Gdańsk, Warszawa, Łódź, Katowice, Poznań i Kraków. Zapraszamy do sklepów nie tylko po odbiór zamówionych towarów jak aparaty, obiektywy ale także w celu uzyskania fachowego doradztwa i możliwość dobrania np. torby do swojego sprzętu fotograficznego.</p>
     </section>
   </main>
@@ -174,13 +162,13 @@ class Component extends DCLogic {
   ];
 
   stores = [
-    { name: 'Warszawa Mokotów', url: 'https://www.cyfrowe.pl/zasady-sprzedazy/mapa-warszawa.html', street: 'ul. Woronicza 24, lok. U1', zip: '02-625 Warszawa', tel: '+48221021630', phone: '22 102 16 30', wk: [10, 18], sat: [10, 14], ll: [52.1903, 21.0068] },
-    { name: 'Warszawa Wola (Canon Store)', url: 'https://www.cyfrowe.pl/zasady-sprzedazy/mapa-warszawa-wola.html', note: 'Salon znajduje się za kawiarnią Alta Qualita Caffe. Przejście do salonu znajduje się za szlabanem pomiędzy budynkami Sokołowska 9 oraz Sokołowska 11.', street: 'ul. Sokołowska 9, lok. U34', zip: '01-142 Warszawa', tel: '+48221021660', phone: '22 102 16 60', wk: [10, 18], sat: null, ll: [52.2335, 20.9690] },
-    { name: 'Gdańsk', url: 'https://www.cyfrowe.pl/zasady-sprzedazy/mapa-gdansk.html', note: 'Wejście od ul. L. Bądkowskiego.', service: 'W sklepie wykonujemy w 10 min. zdjęcia do dokumentów.', street: 'ul. Kartuska 149, lok. 11', zip: '80-138 Gdańsk', tel: '+48587270572', phone: '58 727 05 72', wk: [10, 18], sat: null, ll: [54.3445, 18.6150] },
-    { name: 'Katowice', url: 'https://www.cyfrowe.pl/zasady-sprzedazy/mapa-katowice.html', service: 'W sklepie wykonujemy w 10 min. zdjęcia do dokumentów.', street: 'ul. Chorzowska 108', zip: '40-101 Katowice', tel: '+48323434903', phone: '32 343 49 03', wk: [10, 18], sat: null, ll: [50.2667, 18.9935] },
-    { name: 'Poznań', url: 'https://www.cyfrowe.pl/zasady-sprzedazy/mapa-poznan.html', street: 'ul. Towarowa 45/204', zip: '61-896 Poznań', tel: '+48616698011', phone: '61 669 80 11', wk: [10, 18], sat: null, ll: [52.4025, 16.9370] },
-    { name: 'Łódź', url: 'https://www.cyfrowe.pl/zasady-sprzedazy/sklep-fotograficzny-lodz.html', street: 'ul. płk. J. Kilińskiego 170', zip: '90-354 Łódź', tel: '+48422338018', phone: '42 233 80 18', wk: [10, 18], sat: null, ll: [51.7555, 19.4640] },
-    { name: 'Kraków', url: 'https://www.cyfrowe.pl/zasady-sprzedazy/sklep-fotograficzny-krakow.html', street: 'ul. Masarska 9', zip: '31-534 Kraków', tel: '+48122100261', phone: '12 210 02 61', wk: [10, 18], sat: null, ll: [50.0560, 19.9560] },
+    { name: 'Warszawa Mokotów', url: 'https://www.cyfrowe.pl/p/mapa-warszawa', street: 'ul. Woronicza 24, lok. U1', zip: '02-625 Warszawa', tel: '+48221021630', phone: '22 102 16 30', wk: [10, 18], sat: [10, 14], ll: [52.1903, 21.0068] },
+    { name: 'Warszawa Wola (Canon Store)', url: 'https://www.cyfrowe.pl/p/mapa-warszawa-wola', note: 'Salon znajduje się za kawiarnią Alta Qualita Caffe. Przejście do salonu znajduje się za szlabanem pomiędzy budynkami Sokołowska 9 oraz Sokołowska 11.', street: 'ul. Sokołowska 9, lok. U34', zip: '01-142 Warszawa', tel: '+48221021660', phone: '22 102 16 60', wk: [10, 18], sat: null, ll: [52.2335, 20.9690] },
+    { name: 'Gdańsk', url: 'https://www.cyfrowe.pl/p/mapa-gdansk', note: 'Wejście od ul. L. Bądkowskiego.', service: 'W sklepie wykonujemy w 10 min. zdjęcia do dokumentów.', street: 'ul. Kartuska 149, lok. 11', zip: '80-138 Gdańsk', tel: '+48587270572', phone: '58 727 05 72', wk: [10, 18], sat: null, ll: [54.3445, 18.6150] },
+    { name: 'Katowice', url: 'https://www.cyfrowe.pl/p/mapa-katowice', service: 'W sklepie wykonujemy w 10 min. zdjęcia do dokumentów.', street: 'ul. Chorzowska 108', zip: '40-101 Katowice', tel: '+48323434903', phone: '32 343 49 03', wk: [10, 18], sat: null, ll: [50.2667, 18.9935] },
+    { name: 'Poznań', url: 'https://www.cyfrowe.pl/p/mapa-poznan', street: 'ul. Towarowa 45/204', zip: '61-896 Poznań', tel: '+48616698011', phone: '61 669 80 11', wk: [10, 18], sat: null, ll: [52.4025, 16.9370] },
+    { name: 'Łódź', url: 'https://www.cyfrowe.pl/p/sklep-fotograficzny-lodz', street: 'ul. płk. J. Kilińskiego 170', zip: '90-354 Łódź', tel: '+48422338018', phone: '42 233 80 18', wk: [10, 18], sat: null, ll: [51.7555, 19.4640] },
+    { name: 'Kraków', url: 'https://www.cyfrowe.pl/p/sklep-fotograficzny-krakow', street: 'ul. Masarska 9', zip: '31-534 Kraków', tel: '+48122100261', phone: '12 210 02 61', wk: [10, 18], sat: null, ll: [50.0560, 19.9560] },
   ];
 
   focusStore(i) { this.setState(s => ({ active: s.active === i ? null : i })); }
@@ -231,7 +219,7 @@ class Component extends DCLogic {
     const kiedy = (from) => force === false ? 'jutro ' : (nextDay(from) || 'dzisiaj ');
     const mkStatus = (on, k, from, to) => React.createElement('span', { key: k, style: { display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: '1.3rem', lineHeight: 1.4, fontWeight: 700, color: on ? 'var(--color-positive)' : 'var(--color-neutral-540)' } },
       React.createElement('span', { className: on ? 'cf-dot' : '', 'aria-hidden': true, style: { width: 8, height: 8, borderRadius: '50%', background: on ? 'var(--color-positive, #4caf50)' : 'var(--color-neutral-400)', flex: 'none', animation: on ? 'cfPulse 1.8s ease-out infinite' : 'none' } }),
-      on ? 'Dostępne teraz, do ' + to + ':00' : 'Teraz nieczynne, wracamy ' + kiedy(from) + 'o ' + from + ':00');
+      on ? 'Dostępne do ' + to + ':00' : 'Wracamy ' + kiedy(from) + 'o ' + from + ':00');
     const showStatus = this.props.showLiveStatus ?? true;
     const helpOn = this.props.selfServiceHints ?? true;
     return {
@@ -256,26 +244,9 @@ class Component extends DCLogic {
       topCols: (() => { const w = s.vw ?? window.innerWidth; return w >= 1200 ? 7 : w >= 768 ? 4 : w >= 576 ? 2 : 1; })(),
       lineDot: mkDot(lineOpen, 'l'),
       lineStatus: mkStatus(lineOpen, 'ls', 8, 18),
-      chatStatus: mkStatus(chatOpen, 'cs', 9, 17),
-      intentCols: (() => { const w = s.vw ?? window.innerWidth; return w >= 1024 ? 4 : w >= 576 ? 2 : 1; })(),
-      channelCols: (() => { const w = s.vw ?? window.innerWidth; return w >= 1024 ? 3 : 1; })(),
-      btnWhite: { style: { background: '#fff' } },
-      openChat: (e) => { e.preventDefault(); alert('W sklepie ten przycisk otworzy okno czatu Thulium.'); },
+      chatStatus: mkStatus(chatOpen, 'cs1', 9, 17), chatStatus2: mkStatus(chatOpen, 'cs2', 9, 17), chatStatus3: mkStatus(chatOpen, 'cs3', 9, 17),
+      openChat: (e) => { e.preventDefault(); alert('W sklepie ten kafelek otworzy okno czatu Thulium.'); },
       openWhatsApp: (e) => { e.preventDefault(); alert('Numeru WhatsApp nie ma na stronie sklepu. Trzeba go dostać od obsługi klienta.'); },
-      geoMsgOn: !!s.geoMsg, geoMsg: s.geoMsg || '',
-      findNearest: (e) => {
-        e.preventDefault();
-        const fail = () => this.setState({ geoMsg: 'Nie udało się ustalić lokalizacji. Wybierz miasto z listy.' });
-        if (!navigator.geolocation) return fail();
-        navigator.geolocation.getCurrentPosition((p) => {
-          const r = Math.PI / 180, km = (ll) => { const a = Math.sin((ll[0] - p.coords.latitude) * r / 2) ** 2 + Math.cos(p.coords.latitude * r) * Math.cos(ll[0] * r) * Math.sin((ll[1] - p.coords.longitude) * r / 2) ** 2; return 12742 * Math.asin(Math.sqrt(a)); };
-          const best = [...this.stores].sort((a, b) => km(a.ll) - km(b.ll))[0];
-          const d = Math.round(km(best.ll));
-          this.setState({ activeStore: best.name, geoMsg: 'Najbliżej jest salon ' + best.name + ', około ' + d + ' km od Ciebie.' });
-          const el = document.getElementById('salon-' + best.name.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
-          if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 24, behavior: 'smooth' });
-        }, fail, { timeout: 8000 });
-      },
       chatDot: mkDot(chatOpen, 'c', true), chatDot2: mkDot(chatOpen, 'm', true), chatDot3: mkDot(chatOpen, 'w', true),
       chatOff: !chatOpen,
       chatNext: nextDay(9),
