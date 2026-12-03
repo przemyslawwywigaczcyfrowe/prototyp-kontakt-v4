@@ -1,0 +1,53 @@
+/* ============================================================================
+   Cyfrowe — Typography tokens
+   Single typeface (Lato). The storefront sets html { font-size: 10px } so its
+   rem values are effectively px ÷ 10. Tokens below are expressed in px for
+   portability. Body copy is 13px on mobile, 15px from the md breakpoint up.
+   ============================================================================ */
+
+:root {
+  /* Families */
+  --font-sans: 'Lato', 'Lato Fallback', system-ui, Helvetica, Arial, sans-serif;
+  --font-icon: 'Font Awesome 6 Pro', 'Font Awesome 6 Free', sans-serif;
+  --font-icon-sharp: 'Font Awesome 6 Sharp', 'Font Awesome 6 Pro', sans-serif;
+  --font-icon-brands: 'Font Awesome 6 Brands', sans-serif;
+
+  /* Weights */
+  --fw-light: 300;    /* @kind font */
+  --fw-regular: 400;  /* @kind font */
+  --fw-bold: 700;     /* @kind font */
+  --fw-black: 900;    /* @kind font */
+
+  /* Body / UI sizes (mobile → desktop) */
+  --text-xs: 11px;     /* fine print, price code */
+  --text-sm: 13px;     /* body on mobile, captions, labels */
+  --text-base: 15px;   /* body on desktop, inputs, default UI */
+  --text-md: 17px;
+  --text-lg: 18px;     /* emphasis, large buttons */
+  --text-xl: 20px;
+
+  /* Display / headings (resolved desktop sizes) */
+  --title-18: 18px;
+  --title-20: 20px;
+  --title-24: 24px;
+  --title-28: 28px;
+  --title-30: 30px;
+  --h3: 22px;
+  --h2: 26px;
+  --h1: 32px;
+
+  /* Price sizes (used by the .price scale) */
+  --price-sm: 20px;
+  --price-md: 22px;
+  --price-lg: 24px;
+  --price-xl: 28px;
+  --price-xxl: 36px;
+
+  /* Line heights */
+  --lh-tight: 1em;     /* single-line UI, buttons, prices */
+  --lh-heading: 1.2em; /* all headings + product names */
+  --lh-body: 1.5em;    /* running prose */
+
+  /* Letter spacing — Cyfrowe uses none; Lato is set natural */
+  --tracking-normal: 0;
+}

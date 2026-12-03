@@ -1,0 +1,18 @@
+/* Font Awesome 6 Pro — w publicznym prototypie zastapione darmowym Font Awesome (solid). Glyph codepoints/class names come from the FA 6 stylesheet;
+   these rules point the style classes at the Pro files. Available styles: solid, regular, sharp-solid, sharp-regular, brands. */
+@font-face{font-family:'Font Awesome 6 Pro';font-style:normal;font-weight:900;font-display:block;src:url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/webfonts/fa-solid-900.woff2') format('woff2')}
+@font-face{font-family:'Font Awesome 6 Pro';font-style:normal;font-weight:400;font-display:block;src:url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/webfonts/fa-solid-900.woff2') format('woff2')}
+@font-face{font-family:'Font Awesome 6 Sharp';font-style:normal;font-weight:900;font-display:block;src:url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/webfonts/fa-solid-900.woff2') format('woff2')}
+@font-face{font-family:'Font Awesome 6 Sharp';font-style:normal;font-weight:400;font-display:block;src:url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/webfonts/fa-solid-900.woff2') format('woff2')}
+@font-face{font-family:'Font Awesome 6 Brands';font-style:normal;font-weight:400;font-display:block;src:url('../fonts/fa-brands-400.woff2') format('woff2')}
+:root{--fa-style-family-classic:'Font Awesome 6 Pro'; /* @kind font */
+--fa-style-family-sharp:'Font Awesome 6 Sharp'; /* @kind font */
+--fa-style-family-brands:'Font Awesome 6 Brands'; /* @kind font */
+}
+i.fa-solid,i.fas,i.fa-regular,i.far,i.fa-classic{font-family:'Font Awesome 6 Pro'}
+i.fa-solid,i.fas{font-weight:900}
+i.fa-regular,i.far{font-weight:400}
+i.fa-sharp,i.fass,i.fasr{font-family:'Font Awesome 6 Sharp'}
+i.fa-sharp.fa-solid,i.fass{font-weight:900}
+i.fa-sharp.fa-regular,i.fasr{font-weight:400}
+i.fa-brands,i.fab{font-family:'Font Awesome 6 Brands';font-weight:400}

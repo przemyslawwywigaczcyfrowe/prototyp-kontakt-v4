@@ -1,0 +1,176 @@
+/* ============================================================================
+   Cyfrowe — Color tokens
+   Lifted verbatim from the storefront SCSS (assets/shop/scss/abstracts/
+   variables/_colors.scss). Base palette + scales first, then the semantic
+   :root aliases the product actually consumes.
+   ============================================================================ */
+
+:root {
+  /* ---- Core palette ---------------------------------------------------- */
+  --cf-white: #ffffff;
+  --cf-black: #000000;
+  --cf-gray: #808080;
+
+  --cf-green: #4caf50;
+  --cf-yellow: #eee800;
+  --cf-orange: #ffa764;
+  --cf-red: #dd0031;     /* PRIMARY brand red */
+  --cf-coral: #f08080;
+  --cf-purple: #ac6aa9;
+  --cf-turquoise: #00b7d1; /* SECONDARY brand turquoise */
+
+  /* ---- Gray scale  (100pkt = 20%, 50pkt = 10%, 10pkt = 2%, 5pkt = 1%) -- */
+  --cf-gray-40: #f5f5f5;
+  --cf-gray-50: #f2f2f2;
+  --cf-gray-100: #e6e6e6;
+  --cf-gray-200: #cccccc;
+  --cf-gray-300: #b3b3b3;
+  --cf-gray-400: #999999;
+  --cf-gray-500: #808080;
+  --cf-gray-540: #767676;
+  --cf-gray-680: #525252;
+  --cf-gray-800: #333333;
+  --cf-gray-860: #242424;
+
+  /* ---- Red scale ------------------------------------------------------- */
+  --cf-red-100: #f8ccd6;
+  --cf-red-500: #dd0031;
+  --cf-red-550: #cf002c;
+  --cf-red-a250: #ffdde5; /* tint accent */
+  --cf-red-a450: #ff1146; /* hover accent */
+
+  /* ---- Turquoise scale ------------------------------------------------- */
+  --cf-turquoise-100: #ccf1f6;
+  --cf-turquoise-500: #00b7d1;
+  --cf-turquoise-550: #00a5bc;
+  --cf-turquoise-650: #008092;
+  --cf-turquoise-670: #00798a;
+  --cf-turquoise-800: #004954;
+  --cf-turquoise-a475: #00c4e0;
+
+  /* ---- Yellow scale ---------------------------------------------------- */
+  --cf-yellow-200: #f8f699;
+  --cf-yellow-500: #eee800;
+  --cf-yellow-520: #e4df00;
+  --cf-yellow-a475: #fdf700;
+
+  /* ---- Green scale ----------------------------------------------------- */
+  --cf-green-100: #dbefdc;
+  --cf-green-200: #b7dfb9;
+  --cf-green-300: #94cf96;
+  --cf-green-500: #4caf50;
+  --cf-green-625: #39833c;
+
+  /* ---- Coral / Orange / Purple ---------------------------------------- */
+  --cf-coral-400: #f39999;
+  --cf-coral-500: #f08080;
+  --cf-orange-400: #ffb983;
+  --cf-orange-500: #ffa764;
+  --cf-purple-300: #cda6cb;
+  --cf-purple-500: #ac6aa9;
+
+  /* ---- Social ---------------------------------------------------------- */
+  --cf-color-fb: #1b74e4;
+  --cf-color-fb-hover: #1868cd;
+  --cf-color-yt: #ff0000;
+  --cf-color-x-twitter: #000000;
+  --cf-color-tiktok: #fe2c55;
+
+  /* ========================================================================
+     SEMANTIC ALIASES — the names product code references (--color-*)
+     ======================================================================== */
+
+  /* Brand */
+  --color-primary: var(--cf-red);
+  --color-secondary: var(--cf-turquoise);
+  --color-secondary-100: var(--cf-turquoise-100);
+  --color-secondary-550: var(--cf-turquoise-550);
+  --color-secondary-650: var(--cf-turquoise-650);
+  --color-tertiary: var(--cf-yellow);
+  --color-quaternary: var(--cf-green);
+  --color-quaternary-100: var(--cf-green-100);
+  --color-coral: var(--cf-coral);
+  --color-orange: var(--cf-orange);
+
+  /* Neutrals */
+  --color-neutral-primary: var(--cf-white);
+  --color-neutral-secondary: var(--cf-black);
+  --color-neutral-40: var(--cf-gray-40);
+  --color-neutral-50: var(--cf-gray-50);
+  --color-neutral-100: var(--cf-gray-100);
+  --color-neutral-200: var(--cf-gray-200);
+  --color-neutral-300: var(--cf-gray-300);
+  --color-neutral-400: var(--cf-gray-400);
+  --color-neutral-500: var(--cf-gray);
+  --color-neutral-540: var(--cf-gray-540);
+  --color-neutral-680: var(--cf-gray-680);
+  --color-neutral-800: var(--cf-gray-800);
+  --color-neutral-860: var(--cf-gray-860);
+
+  /* Surfaces & text */
+  --color-bg: var(--cf-gray-50);
+  --color-text: var(--cf-gray-680);
+  --color-title: var(--cf-black);
+  --color-highlight: var(--cf-turquoise-670);
+  --color-highlight-hover: var(--cf-turquoise-800);
+  --color-link: var(--cf-gray-680);
+  --color-link-hover: var(--cf-black);
+
+  /* Buttons */
+  --color-button-primary: var(--cf-red);
+  --color-button-primary-hover: var(--cf-red-a450);
+  --color-button-primary-text: var(--cf-white);
+  --color-button-secondary: var(--cf-turquoise);
+  --color-button-secondary-hover: var(--cf-turquoise-a475);
+  --color-button-secondary-text: var(--cf-white);
+  --color-button-tertiary: var(--cf-yellow);
+  --color-button-tertiary-hover: var(--cf-yellow-a475);
+  --color-button-tertiary-text: var(--cf-black);
+  --color-button-disabled: var(--cf-gray-50);
+  --color-button-disabled-text: var(--cf-gray-200);
+
+  /* Main navigation */
+  --color-main-nav-primary: var(--cf-black);
+  --color-main-nav-secondary: var(--cf-white);
+  --color-main-nav-hover: var(--cf-gray-800);
+  --color-main-nav-promotions: var(--cf-gray-800);
+
+  /* Functional / merchandising */
+  --color-promotion: var(--cf-red);
+  --color-promotion-bg: var(--cf-red-a250);
+  --color-promotion-hover: var(--cf-red-550);
+  --color-sale: var(--cf-yellow);
+  --color-new: var(--cf-green-300);
+  --color-recommend: var(--cf-purple-300);
+  --color-price: var(--cf-black);
+  --color-rating: var(--cf-yellow);
+
+  --color-info-bg: var(--cf-turquoise-100);
+  --color-warning-bg: var(--cf-yellow-200);
+  --color-error: var(--cf-red);
+  --color-error-bg: var(--cf-red-a250);
+  --color-positive: var(--cf-green);
+  --color-positive-bg: var(--cf-green-100);
+  --color-positive-200: var(--cf-green-200);
+  --color-positive-300: var(--cf-green-300);
+
+  /* Availability */
+  --color-available: var(--cf-green);
+  --color-available-text: var(--cf-green-625);
+  --color-unavailable: var(--cf-gray-200);
+  --color-to-order: var(--cf-turquoise);
+  --color-preview: var(--cf-yellow);
+  --color-preorder: var(--cf-purple);
+  --color-notification: var(--cf-turquoise);
+
+  /* Form controls */
+  --color-control-basic: var(--cf-gray);
+  --color-control-disabled: var(--cf-gray-200);
+
+  /* Social */
+  --color-fb: var(--cf-color-fb);
+  --color-fb-hover: var(--cf-color-fb-hover);
+  --color-yt: var(--cf-color-yt);
+  --color-x-twitter: var(--cf-color-x-twitter);
+  --color-tiktok: var(--cf-color-tiktok);
+}

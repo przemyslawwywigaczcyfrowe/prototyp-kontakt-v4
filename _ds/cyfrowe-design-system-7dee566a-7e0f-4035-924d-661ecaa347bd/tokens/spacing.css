@@ -1,0 +1,63 @@
+/* ============================================================================
+   Cyfrowe — Spacing, radii, shadows, layout, motion
+   ============================================================================ */
+
+:root {
+  /* ---- Spacing scale --------------------------------------------------- */
+  /* Cyfrowe spaces on a loose 6px rhythm: 6 / 9 / 12 / 15 / 18 / 24 / 30 / 42 */
+  --space-1: 6px;
+  --space-2: 9px;
+  --space-3: 12px;
+  --space-4: 15px;   /* = site gutter */
+  --space-5: 18px;
+  --space-6: 24px;   /* card / section padding */
+  --space-7: 30px;
+  --space-8: 42px;
+
+  /* ---- Layout ---------------------------------------------------------- */
+  --site-gutter: 15px;
+  --site-width-min: 360px;
+  --container-width-max: 1366px;
+
+  /* ---- Control sizing -------------------------------------------------- */
+  --control-padding: 7px;               /* checkbox/radio inner pad */
+  --input-padding-vertical: 17px;       /* text field / select */
+  --input-padding-horizontal: 15px;
+
+  /* Button heights (mobile → desktop pairs, see Button component) */
+  --button-h-xsmall: 30px;
+  --button-h-small: 36px;
+  --button-h-medium: 42px;
+  --button-h-large: 48px;
+  --button-h-xlarge: 54px;
+
+  /* ---- Radii ----------------------------------------------------------- */
+  /* Cyfrowe is a square-cornered system. Sharp corners everywhere; the only
+     rounding is fully-pill merchandising labels and circular icon buttons. */
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-pill: 50px;
+  --radius-circle: 50%;
+
+  /* ---- Borders --------------------------------------------------------- */
+  /* Inputs use a 1px outline (offset -1px); focus thickens to a 2px outline.
+     Buttons carry borders as inset box-shadow so layout never shifts. */
+  --border-width: 1px;
+  --border-width-focus: 2px;
+  --border-color: var(--color-control-basic);
+  --border-color-subtle: var(--color-neutral-200);
+
+  /* ---- Shadows --------------------------------------------------------- */
+  --shadow-header: 0 0 12px rgba(0, 0, 0, 0.12);
+  --shadow-header-mobile: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-dropdown: 0 6px 12px rgba(0, 0, 0, 0.12);
+  --shadow-card: 0 0 12px rgba(0, 0, 0, 0.08);
+  --shadow-modal: 0 10px 40px rgba(0, 0, 0, 0.2);
+
+  /* ---- Motion ---------------------------------------------------------- */
+  /* The product transitions on 200ms ease-in for color/background/box-shadow.
+     No bounces, no spring; quiet and utilitarian. */
+  --transition-fast: 150ms ease-in; /* @kind other */
+  --transition: 200ms ease-in;      /* @kind other */
+  --ease: ease-in;                  /* @kind other */
+}
