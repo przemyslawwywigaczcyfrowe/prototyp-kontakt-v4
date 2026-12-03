@@ -66,30 +66,13 @@
           <span style="font-size:1.3rem;line-height:1.4;color:var(--color-text)">Wystarczy numer zamówienia i e-mail.</span>
           </div>
         </a>
-        <a href="#" onClick="{{ openChat }}" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};transition:background 200ms ease-in;color:var(--color-text)" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
+        <a href="#" onClick="{{ openWrite }}" aria-haspopup="dialog" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};transition:background 200ms ease-in;color:var(--color-text)" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
           <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-regular fa-comment-dots" style="font-size:1.6rem;color:var(--color-title)"></i></span></div>
           <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
-          <span style="display:flex;align-items:center;gap:9px"><span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2">Czat na żywo</span></span>
+          <span style="display:flex;align-items:center;gap:9px"><span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2">Napisz do nas</span></span>
           {{ chatStatus }}
           <span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-clock" style="font-size:1.2rem"></i><span>pon.–pt. 9:00–17:00</span></span>
-          <sc-if value="{{ chatOff }}" hint-placeholder-val="{{ false }}"><span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-envelope" style="font-size:1.2rem"></i><span>Zostaw wiadomość</span></span></sc-if>
-          </div>
-        </a>
-        <a href="https://m.me/CyfrowePL" target="_blank" rel="noopener" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};transition:background 200ms ease-in;color:var(--color-text)" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
-          <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-brands fa-facebook-messenger" style="font-size:1.8rem;color:var(--color-title)"></i></span></div>
-          <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
-          <span style="display:flex;align-items:center;gap:9px"><span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2">Messenger</span></span>
-          {{ chatStatus2 }}
-          <span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-clock" style="font-size:1.2rem"></i><span>pon.–pt. 9:00–17:00</span></span>
-          <sc-if value="{{ chatOff }}" hint-placeholder-val="{{ false }}"><span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-envelope" style="font-size:1.2rem"></i><span>Zostaw wiadomość</span></span></sc-if>
-          </div>
-        </a>
-        <a href="#" onClick="{{ openWhatsApp }}" style="background:{{ tileBg }};padding:18px;display:flex;flex-direction:{{ tileDir }};align-items:flex-start;gap:{{ tileGap }};transition:background 200ms ease-in;color:var(--color-text)" style-hover="background:var(--color-neutral-100);color:var(--color-text)">
-          <div style="flex:none"><span style="width:40px;height:40px;border-radius:50%;background:{{ tileIconBg }};display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-brands fa-whatsapp" style="font-size:1.8rem;color:var(--color-title)"></i></span></div>
-          <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
-          <span style="display:flex;align-items:center;gap:9px"><span style="font-size:1.7rem;font-weight:700;color:var(--color-title);line-height:1.2">WhatsApp</span></span>
-          {{ chatStatus3 }}
-          <span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-clock" style="font-size:1.2rem"></i><span>pon.–pt. 9:00–17:00</span></span>
+          <span style="font-size:1.3rem;line-height:1.4;color:var(--color-text)">Czat, Messenger lub WhatsApp</span>
           <sc-if value="{{ chatOff }}" hint-placeholder-val="{{ false }}"><span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-envelope" style="font-size:1.2rem"></i><span>Zostaw wiadomość</span></span></sc-if>
           </div>
         </a>
@@ -144,6 +127,39 @@
       <p style="margin:0;max-width:900px;text-wrap:pretty">Sklep fotograficzny Cyfrowe.pl posiada swoją główną siedzibę w mieście Gdańsk oraz sklepy stacjonarne w miastach: Gdańsk, Warszawa, Łódź, Katowice, Poznań i Kraków. Zapraszamy do sklepów nie tylko po odbiór zamówionych towarów jak aparaty, obiektywy ale także w celu uzyskania fachowego doradztwa i możliwość dobrania np. torby do swojego sprzętu fotograficznego.</p>
     </section>
   </main>
+  <sc-if value="{{ writeOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeWrite }}" style="position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.5);display:flex;justify-content:flex-end">
+      <div role="dialog" aria-modal="true" aria-label="Napisz do nas" onClick="{{ stopClick }}" style="width:{{ panelW }};max-width:100%;height:100%;background:#fff;display:flex;flex-direction:column;box-sizing:border-box;overflow-y:auto">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 18px;border-bottom:1px solid var(--color-neutral-100)">
+          <h2 style="margin:0;font-size:1.8rem;font-weight:700;line-height:1.2;color:var(--color-title)">Napisz do nas</h2>
+          <button type="button" onClick="{{ closeWrite }}" aria-label="Zamknij" style="width:40px;height:40px;border-radius:50%;border:0;background:var(--color-neutral-50);cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--color-title)"><i class="fa-regular fa-xmark" style="font-size:1.6rem"></i></button>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;padding:18px">
+          {{ chatStatus2 }}
+          <span style="display:flex;gap:9px;align-items:baseline;font-size:1.3rem;line-height:1.4;color:var(--color-text)"><i class="fa-regular fa-clock" style="font-size:1.2rem"></i><span>pon.–pt. 9:00–17:00</span></span>
+          <sc-if value="{{ chatOff }}" hint-placeholder-val="{{ false }}"><span style="font-size:1.5rem;line-height:1.4;color:var(--color-text)">Teraz nikt nie odpowie na bieżąco. Zostaw wiadomość, a odpiszemy w najbliższy dzień roboczy od 9:00.</span></sc-if>
+          <span style="font-size:1.5rem;font-weight:700;line-height:1.2;color:var(--color-title);padding-top:6px">Gdzie wolisz pisać?</span>
+          <div style="display:flex;flex-direction:column;gap:6px">
+          <a href="#" onClick="{{ openChat }}" style="display:flex;align-items:center;gap:15px;padding:15px 18px;background:#fff;outline:1px solid var(--color-neutral-100);outline-offset:-1px;color:var(--color-text);transition:background 200ms ease-in" style-hover="background:var(--color-neutral-50);color:var(--color-text)">
+            <span style="width:40px;height:40px;border-radius:50%;background:var(--color-neutral-50);display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-regular fa-comment-dots" style="font-size:1.7rem;color:var(--color-title)"></i></span>
+            <span style="display:flex;flex-direction:column;gap:3px;min-width:0;flex:1"><span style="font-size:1.5rem;font-weight:700;line-height:1.2;color:var(--color-title)">Czat na stronie</span><span style="font-size:1.3rem;line-height:1.4">Okno czatu otworzy się na tej stronie.</span></span>
+            <i class="fa-regular fa-angle-right" style="font-size:1.6rem;color:var(--color-title)"></i>
+          </a>
+          <a href="https://m.me/CyfrowePL" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:15px;padding:15px 18px;background:#fff;outline:1px solid var(--color-neutral-100);outline-offset:-1px;color:var(--color-text);transition:background 200ms ease-in" style-hover="background:var(--color-neutral-50);color:var(--color-text)">
+            <span style="width:40px;height:40px;border-radius:50%;background:var(--color-neutral-50);display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-brands fa-facebook-messenger" style="font-size:1.7rem;color:var(--color-title)"></i></span>
+            <span style="display:flex;flex-direction:column;gap:3px;min-width:0;flex:1"><span style="font-size:1.5rem;font-weight:700;line-height:1.2;color:var(--color-title)">Messenger</span><span style="font-size:1.3rem;line-height:1.4">Rozmowa otworzy się w Messengerze.</span></span>
+            <i class="fa-regular fa-angle-right" style="font-size:1.6rem;color:var(--color-title)"></i>
+          </a>
+          <a href="#" onClick="{{ openWhatsApp }}" style="display:flex;align-items:center;gap:15px;padding:15px 18px;background:#fff;outline:1px solid var(--color-neutral-100);outline-offset:-1px;color:var(--color-text);transition:background 200ms ease-in" style-hover="background:var(--color-neutral-50);color:var(--color-text)">
+            <span style="width:40px;height:40px;border-radius:50%;background:var(--color-neutral-50);display:flex;align-items:center;justify-content:center;flex:none"><i class="fa-brands fa-whatsapp" style="font-size:1.7rem;color:var(--color-title)"></i></span>
+            <span style="display:flex;flex-direction:column;gap:3px;min-width:0;flex:1"><span style="font-size:1.5rem;font-weight:700;line-height:1.2;color:var(--color-title)">WhatsApp</span><span style="font-size:1.3rem;line-height:1.4">Rozmowa otworzy się w WhatsAppie.</span></span>
+            <i class="fa-regular fa-angle-right" style="font-size:1.6rem;color:var(--color-title)"></i>
+          </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </sc-if>
 
 </div>
 </x-dc>
@@ -241,11 +257,16 @@ class Component extends DCLogic {
       linkFs: (s.vw ?? window.innerWidth) >= 768 ? '1.5rem' : '1.3rem',
       tileDir: (s.vw ?? window.innerWidth) < 768 ? 'row' : 'column',
       tileGap: (s.vw ?? window.innerWidth) < 768 ? '15px' : '12px',
-      topCols: (() => { const w = s.vw ?? window.innerWidth; return w >= 1200 ? 7 : w >= 768 ? 4 : w >= 576 ? 2 : 1; })(),
+      topCols: (() => { const w = s.vw ?? window.innerWidth; return w >= 1200 ? 5 : w >= 768 ? 3 : w >= 576 ? 2 : 1; })(),
       lineDot: mkDot(lineOpen, 'l'),
       lineStatus: mkStatus(lineOpen, 'ls', 8, 18),
       chatStatus: mkStatus(chatOpen, 'cs1', 9, 17), chatStatus2: mkStatus(chatOpen, 'cs2', 9, 17), chatStatus3: mkStatus(chatOpen, 'cs3', 9, 17),
-      openChat: (e) => { e.preventDefault(); alert('W sklepie ten kafelek otworzy okno czatu Thulium.'); },
+      writeOpen: !!s.writeOpen,
+      openWrite: (e) => { e.preventDefault(); this.setState({ writeOpen: true }); },
+      closeWrite: () => this.setState({ writeOpen: false }),
+      stopClick: (e) => e.stopPropagation(),
+      panelW: (s.vw ?? window.innerWidth) < 576 ? '100%' : '420px',
+      openChat: (e) => { e.preventDefault(); alert('W sklepie ten przycisk otworzy okno czatu Thulium.'); },
       openWhatsApp: (e) => { e.preventDefault(); alert('Numeru WhatsApp nie ma na stronie sklepu. Trzeba go dostać od obsługi klienta.'); },
       chatDot: mkDot(chatOpen, 'c', true), chatDot2: mkDot(chatOpen, 'm', true), chatDot3: mkDot(chatOpen, 'w', true),
       chatOff: !chatOpen,
